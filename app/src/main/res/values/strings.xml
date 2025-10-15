@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Evaluacion_01</string>
+    <string name="title">Asistencia CUValles</string>
+    <string name="name">Ingresa tu nombre</string>
+    <string name="next">Siguiente</string>
+    <string name="second_title">¡Bienvenido</string>
+    <string name="cuvalles">Centro Universitario de los Valles</string>
+    <string name="desc">El Centro Universitario de los Valles es una institución
+        educativa que forma parte de la Universidad de Guadalajara en México.
+        Se encuentra ubicado en Ameca, Jalisco. La Universidad de Guadalajara es
+        una de las instituciones educativas más grandes y prestigiosas de México.</string>
+    <string name="main">Volver</string>
+    <string name="web">Más</string>
+</resources>
